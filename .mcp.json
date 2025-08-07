@@ -1,0 +1,9 @@
+{
+	"mcpServers": {
+		"task-manager": {
+			"command": "node",
+			"args": ["mcp-server/server.js"],
+			"cwd": "/Users/bhjo0930/workspace/task-manager"
+		}
+	}
+}
